@@ -1,0 +1,5 @@
+themes/**
+
+!themes/*.sh
+!themes/*.sed
+!themes/.Eldritch**
