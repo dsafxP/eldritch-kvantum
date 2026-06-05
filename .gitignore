@@ -1,5 +1,5 @@
 themes/**
 
-!themes/*.sh
+!themes/justfile
 !themes/*.sed
 !themes/.Eldritch**
