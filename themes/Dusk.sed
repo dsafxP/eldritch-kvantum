@@ -1,6 +1,6 @@
 s/@@BACKGROUND@@/#f0f3f4/g
 s/@@BACKGROUND_ALT@@/#e2e6e8/g
-s/@@BACKGROUND_DIM@@/#eaedec/g
+s/@@BACKGROUND_DIM@@/#d5d9db/g
 s/@@FOREGROUND@@/#1e2029/g
 s/@@TEXT@@/#5b73dc/g
 s/@@TEXT_DIM@@/#3c5092/g
