@@ -20,5 +20,6 @@ s/@@RED@@/#fb5b66/g
 s/@@YELLOW@@/#fff952/g
 s/@@BACKGROUND_TEXT@@/#1e2029/g
 s/@@FOREGROUND_TEXT@@/#1e2029/g
+s/@@GLOBAL_TEXT@@/#1e2029/g
 s/@@DARK@@/false/g
 s/@@VARIANT@@/Dusk/g

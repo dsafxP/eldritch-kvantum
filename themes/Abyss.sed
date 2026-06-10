@@ -20,5 +20,6 @@ s/@@RED@@/#cc5860/g
 s/@@YELLOW@@/#ccd663/g
 s/@@BACKGROUND_TEXT@@/#d8e6e6/g
 s/@@FOREGROUND_TEXT@@/#d8e6e6/g
+s/@@GLOBAL_TEXT@@/#d8e6e6/g
 s/@@DARK@@/true/g
 s/@@VARIANT@@/Abyss/g

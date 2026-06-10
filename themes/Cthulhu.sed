@@ -20,5 +20,6 @@ s/@@RED@@/#f16c75/g
 s/@@YELLOW@@/#f1fc79/g
 s/@@BACKGROUND_TEXT@@/#2a2d45/g
 s/@@FOREGROUND_TEXT@@/#ebfafa/g
+s/@@GLOBAL_TEXT@@/#4a5a8a/g
 s/@@DARK@@/true/g
 s/@@VARIANT@@/Cthulhu/g
