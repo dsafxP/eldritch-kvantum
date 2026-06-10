@@ -32,7 +32,3 @@ Main Theme repo can be found [here](https://github.com/eldritch-theme/eldritch)
    ```
 3. Open Kvantum Manager
 4. Apply the theme
-
-### Building
-
-Execute ``themes/deploy.sh`` to build.
