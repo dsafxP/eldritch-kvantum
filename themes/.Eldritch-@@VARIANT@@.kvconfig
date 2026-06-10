@@ -90,8 +90,8 @@ button.text.color=@@FOREGROUND_TEXT@@
 disabled.text.color=@@TEXT_DIM@@
 tooltip.text.color=@@TEXT@@
 highlight.text.color=@@BACKGROUND_TEXT@@
-link.color=@@BLUE@@
-link.visited.color=@@CYAN@@
+link.color=@@LINK_ACCENT@@
+link.visited.color=@@VISITED_ACCENT@@
 progress.indicator.text.color=@@BACKGROUND_TEXT@@
 progress.inactive.indicator.text.color=@@BACKGROUND_TEXT@@
 

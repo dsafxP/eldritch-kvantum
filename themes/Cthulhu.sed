@@ -21,5 +21,7 @@ s/@@YELLOW@@/#f1fc79/g
 s/@@BACKGROUND_TEXT@@/#2a2d45/g
 s/@@FOREGROUND_TEXT@@/#ebfafa/g
 s/@@GLOBAL_TEXT@@/#4a5a8a/g
+s/@@LINK_ACCENT@@/#04d1f9/g
+s/@@VISITED_ACCENT@@/#a48cf2/g
 s/@@DARK@@/true/g
 s/@@VARIANT@@/Cthulhu/g

@@ -21,5 +21,7 @@ s/@@YELLOW@@/#ccd663/g
 s/@@BACKGROUND_TEXT@@/#d8e6e6/g
 s/@@FOREGROUND_TEXT@@/#d8e6e6/g
 s/@@GLOBAL_TEXT@@/#d8e6e6/g
+s/@@LINK_ACCENT@@/#0396b3/g
+s/@@VISITED_ACCENT@@/#8b75d9/g
 s/@@DARK@@/true/g
 s/@@VARIANT@@/Abyss/g
